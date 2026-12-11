@@ -16,13 +16,17 @@ Once the SCR is turned ON, it remains in the ON state even after the gate curren
 The SCR V-I characteristic consists of forward blocking, forward conduction and reverse blocking regions. In the forward blocking region, only a small leakage current flows. After triggering, the SCR enters the forward conduction region, where the current increases substantially while the voltage across the device is low. In reverse bias, only a small reverse leakage current flows until breakdown.
 4. PIN DIAGRAM / SYMBOL
 SCR terminals:  Anode (A)   |   Gate (G)   |   Cathode (K)
-5. CIRCUIT CONNECTION
+<img width="2015" height="1096" alt="image" src="https://github.com/user-attachments/assets/01bf881a-51f5-4564-afca-e1eb2a78f0eb" />
 
-6. 
+6. CIRCUIT CONNECTION
+
+
+7. 
 The main anode-cathode circuit consists of the regulated DC supply, a 1 kΩ series resistor, an ammeter and the SCR. A voltmeter is connected across the SCR to measure VAK. A separate regulated supply is connected through a 1 kΩ resistor to the gate, with a gate ammeter to measure IG.
  
 Reference circuit diagram from the supplied lab record.
 6. CHARACTERISTIC CURVE
+<img width="1605" height="2048" alt="image" src="https://github.com/user-attachments/assets/9cc321ca-7b1c-4a45-97c8-605553fc4d8b" />
 
 
 
@@ -42,8 +46,8 @@ Reference characteristic curve from the supplied lab record.
 9. Repeat the procedure for another suitable gate current (for example, IG = 1.2 mA) and verify the characteristics.
 8. OBSERVATION / TABULATION
 Gate current, IG: 0.7 mA
-VAK (V)	IAK (mA)
-	
+<img width="1812" height="1856" alt="image" src="https://github.com/user-attachments/assets/07af8d49-e03d-4ee6-a974-c663ef2fb8b4" />
+
 	
 	
 	
@@ -62,7 +66,9 @@ Forward breakover voltage, VBO = 11.5 V (from the recorded observation).
 Holding voltage, VH ≈ 0.72 V (from the recorded observation).
 Holding current, IH ≈ 12.4 mA (as recorded in the supplied observation/result).
 Forward resistance, RF = ΔVAK / ΔIAK, to be obtained from the slope of the appropriate portion of the plotted characteristic.
-10. RESULT
+![Uploading image.png…]()
+
+11. RESULT
 The V-I characteristics of the SCR have been studied and plotted.
 Forward breakover voltage, VBO = 11.5 V.
 Holding voltage, VH = 0.72 V.
